@@ -4,7 +4,7 @@ description: The complete guide to BettingBot — setup, every tab, every featur
 
 # Welcome to BettingBot
 
-BettingBot reads the +EV picks from your **BetSniper** Top-Down EV page, finds the exact same bet at your bookies, checks the price is still good, and places it for you — within the limits you set. It also tracks every bet, settles the results, and shows you how you're going.
+BettingBot reads the +EV picks from your [**BetSniper**](https://www.betsniper.com.au) Top-Down EV page, finds the exact same bet at your bookies, checks the price is still good, and places it for you — within the limits you set. It also tracks every bet, settles the results, and shows you how you're going.
 
 ![BettingBot overview](.gitbook/assets/overview.png)
 
@@ -30,6 +30,7 @@ BettingBot reads the +EV picks from your **BetSniper** Top-Down EV page, finds t
 ## Where to start
 
 1. **New here?** Go to [Setup](getting-started/setup.md) and follow it top to bottom.
+   * No BetSniper account yet? BetSniper has a **free 7-day trial**: [betsniper.com.au](https://www.betsniper.com.au).
 2. Then read [Recommended settings](getting-started/recommended-settings.md) and [Keep your PC awake](getting-started/keep-your-pc-awake.md).
 3. Every page of the app has its own page in this guide — see **The tabs** in the menu.
 4. Something not working? [Troubleshooting](help/troubleshooting.md) and the [FAQ](help/faq.md).

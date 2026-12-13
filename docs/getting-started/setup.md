@@ -8,7 +8,7 @@ This takes about 20 minutes. You'll need:
 
 * A **Windows** PC that can stay on while the bot runs (see [Keep your PC awake](keep-your-pc-awake.md)).
 * **Google Chrome**.
-* Your own **BetSniper** subscription.
+* Your own **BetSniper** subscription. New to BetSniper? It has a **free 7-day trial** — sign up at [betsniper.com.au](https://www.betsniper.com.au).
 * Your own accounts at the bookies you want to use.
 * A **licence key** from the bot owner (it starts with `BB2-`), and a **Discord** account (the licence website logs you in with Discord).
 
@@ -56,7 +56,7 @@ The extension updates itself whenever the bot updates. You don't need to reload 
 
 ## Step 4: Open BetSniper
 
-1. In Chrome, log in to BetSniper.
+1. In Chrome, log in to BetSniper ([betsniper.com.au](https://www.betsniper.com.au) — or start the **free 7-day trial** there if you don't have an account).
 2. Open the **Top-Down EV** page and leave that tab open.
 3. Back in BettingBot, the [BetSniper Feed](../tabs/betsniper-feed.md) page should say **Live** within a minute.
 

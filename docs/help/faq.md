@@ -4,6 +4,14 @@ description: Quick answers to common questions.
 
 # FAQ
 
+## Do I need a BetSniper subscription?
+
+Yes — the bot bets the picks from **your own** BetSniper page. BetSniper has a **free 7-day trial**, so you can try the bot (in dry run) before paying: [betsniper.com.au](https://www.betsniper.com.au).
+
+{% hint style="info" %}
+Use the trial to run the bot in **DRY RUN** for a few days and see what it would have bet.
+{% endhint %}
+
 ## Does the bot need my passwords?
 
 No. It uses the logins already in your Chrome (the site's own session, passed over by the extension on your own PC). The only exception is if **you** turn on auto re-login for TAB or Sportsbet — then the login you save is kept in Windows Credential Manager on your PC, never in a file and never sent anywhere.
