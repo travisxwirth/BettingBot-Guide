@@ -1,0 +1,12 @@
+﻿$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: BettingBot Guide
+  structure:
+    - type: space
+      key: guide
+      title: BettingBot Guide
+      path: guide
+      default: true
+      content:
+        directory: ./docs
+        language: en
