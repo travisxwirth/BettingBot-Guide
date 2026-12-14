@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: BettingBot Guide
+  title: Puntix Guide
   structure:
     - type: space
       key: guide
-      title: BettingBot Guide
+      title: Puntix Guide
       path: guide
       default: true
       content:

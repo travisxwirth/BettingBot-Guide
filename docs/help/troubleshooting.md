@@ -56,12 +56,12 @@ BetSniper sometimes shows Cloudflare's **"Verify you are human"** box. Betting p
 ## Feed says "No updates" or "Waiting for the BetSniper tab"
 
 * The BetSniper Top-Down EV tab must be open in Chrome.
-* The extension must be on (`chrome://extensions` > BettingBot Session Link).
+* The extension must be on (`chrome://extensions` > Puntix Session Link).
 * If BetSniper's list stays empty for 3 minutes, the bot refreshes the tab by itself.
 
 ## Chrome extension not reporting
 
-* Chrome must be open, with **BettingBot Session Link** switched on in `chrome://extensions`.
+* Chrome must be open, with **Puntix Session Link** switched on in `chrome://extensions`.
 * If it's missing, load it again: [Setup step 3](../getting-started/setup.md#step-3-install-the-chrome-extension-session-link).
 
 ## Bets aren't settling

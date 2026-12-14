@@ -19,14 +19,14 @@ Nothing is shared between you and anyone else except the program itself. Your Be
 ## Step 1: Download and install
 
 1. Open the **licence website** the owner sent you and click **Log in with Discord**.
-2. Click **Download BettingBot (latest)**. (The button only shows once your key is active.)
+2. Click **Download Puntix (latest)**. (The button only shows once your key is active.)
 3. Run the installer. You don't need admin rights.
    * Windows may say *"Windows protected your PC"* because the program isn't code-signed. Click **More info** > **Run anyway**.
-4. Start BettingBot from the Start menu or the desktop shortcut.
+4. Start Puntix from the Start menu or the desktop shortcut.
 
 ## Step 2: Activate your licence
 
-The first time it starts, BettingBot asks for your licence key.
+The first time it starts, Puntix asks for your licence key.
 
 ![Licence screen](../.gitbook/assets/licence_dialog.png)
 
@@ -48,9 +48,9 @@ The extension connects your Chrome to the bot: it passes your BetSniper picks an
 1. In Chrome, go to `chrome://extensions`.
 2. Turn on **Developer mode** (top right).
 3. Click **Load unpacked** and choose this folder:\
-   `%LOCALAPPDATA%\Programs\BettingBot\chrome_extension`\
+   `%LOCALAPPDATA%\Programs\Puntix\chrome_extension`\
    (paste that into the folder box and press Enter).
-4. You should now see **BettingBot Session Link** in your extensions. Pin it to the toolbar if you like.
+4. You should now see **Puntix Session Link** in your extensions. Pin it to the toolbar if you like.
 
 The extension updates itself whenever the bot updates. You don't need to reload it.
 
@@ -58,7 +58,7 @@ The extension updates itself whenever the bot updates. You don't need to reload 
 
 1. In Chrome, log in to BetSniper ([betsniper.com.au](https://www.betsniper.com.au) — or start the **free 7-day trial** there if you don't have an account).
 2. Open the **Top-Down EV** page and leave that tab open.
-3. Back in BettingBot, the [BetSniper Feed](../tabs/betsniper-feed.md) page should say **Live** within a minute.
+3. Back in Puntix, the [BetSniper Feed](../tabs/betsniper-feed.md) page should say **Live** within a minute.
 
 {% hint style="warning" %}
 The bot can only see what your Top-Down EV page shows. Set your filters on BetSniper the way you want them (sports, bookies, odds, min EV) — and set the **same odds and EV range** in the bot's [Bankroll & Limits](../tabs/bankroll-and-limits.md#staking-betsniper-units) page.
@@ -106,7 +106,7 @@ Still in [Bankroll & Limits](../tabs/bankroll-and-limits.md):
 Pings tell you when a bet goes on, a result comes in, a bookie logs out, or something needs you.
 
 1. In Discord, open the channel you want pings in > **Edit Channel** > **Integrations** > **Webhooks** > **New Webhook** > **Copy Webhook URL**.
-2. In BettingBot go to [Settings > Webhook](../tabs/settings.md#webhook), paste it, tick the pings you want, and click **Send test**.
+2. In Puntix go to [Settings > Webhook](../tabs/settings.md#webhook), paste it, tick the pings you want, and click **Send test**.
 
 See [Discord pings](../help/discord-pings.md) for what each one means.
 
@@ -134,4 +134,4 @@ From here the bot places **real bets with real money** at every bookie set to LI
 
 ## Updates
 
-When a new version is out, the app tells you (*"BettingBot 1.x.x is available"*) and shows the patch notes. Click **Update now** (or later, from [Settings > Updates](../tabs/settings.md#updates) > **Install update…**). It installs once no bet is being placed and restarts by itself. Your settings, bets and logins are kept.
+When a new version is out, the app tells you (*"Puntix 1.x.x is available"*) and shows the patch notes. Click **Update now** (or later, from [Settings > Updates](../tabs/settings.md#updates) > **Install update…**). It installs once no bet is being placed and restarts by itself. Your settings, bets and logins are kept.

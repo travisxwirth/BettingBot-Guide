@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Welcome to BettingBot](README.md)
+* [Welcome to Puntix](README.md)
 
 ## Getting started
 

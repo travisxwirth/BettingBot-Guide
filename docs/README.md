@@ -1,12 +1,12 @@
 ---
-description: The complete guide to BettingBot — setup, every tab, every feature.
+description: The complete guide to Puntix — setup, every tab, every feature.
 ---
 
-# Welcome to BettingBot
+# Welcome to Puntix
 
-BettingBot reads the +EV picks from your [**BetSniper**](https://www.betsniper.com.au) Top-Down EV page, finds the exact same bet at your bookies, checks the price is still good, and places it for you — within the limits you set. It also tracks every bet, settles the results, and shows you how you're going.
+Puntix reads the +EV picks from your [**BetSniper**](https://www.betsniper.com.au) Top-Down EV page, finds the exact same bet at your bookies, checks the price is still good, and places it for you — within the limits you set. It also tracks every bet, settles the results, and shows you how you're going.
 
-![BettingBot overview](.gitbook/assets/overview.png)
+![Puntix overview](.gitbook/assets/overview.png)
 
 ## What it does, in short
 

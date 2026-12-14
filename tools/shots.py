@@ -1,6 +1,6 @@
-"""Demo screenshots of every BettingBot tab (fake data, temp data folder).
+"""Demo screenshots of every Puntix tab (fake data, temp data folder).
 
-Usage (Linux or Windows):  BB_SRC=<path to BettingBot source> python tools/shots.py [output folder]
+Usage (Linux or Windows):  BB_SRC=<path to Puntix source> python tools/shots.py [output folder]
 On a server without a screen, set QT_QPA_PLATFORM=offscreen."""
 import json, os, random, sys, tempfile, time
 from datetime import datetime, timedelta, timezone
@@ -129,7 +129,7 @@ def run():
     for lab in w.findChildren(QLabel):
         t = lab.text()
         if str(d) in t or os.environ.get("BB_SRC", "~~") in t:
-            lab.setText("C:\\Users\\You\\AppData\\Roaming\\BettingBot")
+            lab.setText("C:\\Users\\You\\AppData\\Roaming\\Puntix")
     for name, pg in pages:
         w.tabs.setCurrentWidget(pg)
         try:
@@ -161,7 +161,7 @@ def run():
             from PySide6.QtWidgets import QLabel as _L
             for lab in dlg.findChildren(_L):
                 if "chrome_extension" in lab.text():
-                    lab.setText(lab.text().replace(os.path.join(os.environ.get("BB_SRC", ""), "chrome_extension"), "%LOCALAPPDATA%\\Programs\\BettingBot\\chrome_extension"))
+                    lab.setText(lab.text().replace(os.path.join(os.environ.get("BB_SRC", ""), "chrome_extension"), "%LOCALAPPDATA%\\Programs\\Puntix\\chrome_extension"))
             for _ in range(5):
                 QApplication.processEvents(); time.sleep(0.05)
             dlg.grab().save(str(OUT / f"{name}.png")); print("saved", name); dlg.close()
